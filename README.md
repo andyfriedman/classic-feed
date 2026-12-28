@@ -31,34 +31,42 @@ Click the extension's icon to turn any of these on or off.
 
 ### Chrome, Edge and Brave
 
-1. Download `classic-feed-chrome-<version>.zip` from the [latest release](https://github.com/andyfriedman/classic-feed/releases/latest).
-2. Unzip it somewhere you will keep it. The browser loads the extension from that folder, so don't delete it.
-3. Open the extensions page: `chrome://extensions`, `edge://extensions` or `brave://extensions`.
-4. Turn on **Developer mode**.
-5. Click **Load unpacked** and choose the `classic-feed-chrome` folder.
-6. Reload Facebook.
+1. Go to the [latest release](https://github.com/andyfriedman/classic-feed/releases/latest) page. Under **Assets**, click the file whose name starts with `classic-feed-chrome` to download it.
+2. Find the downloaded zip file, usually in your **Downloads** folder, and unzip it (on Windows, right-click it and choose **Extract All…**; on a Mac, double-click it).
+3. Move the unzipped `classic-feed-chrome` folder somewhere you will keep it, such as **Documents**. The browser runs the extension from this folder, so it will stop working if you move or delete the folder later.
+4. Open a new tab, type the address for your browser in the address bar at the top, and press **Enter**:
+   - Chrome: `chrome://extensions`
+   - Edge: `edge://extensions`
+   - Brave: `brave://extensions`
+5. Turn on the **Developer mode** switch on that page.
+6. Click the **Load unpacked** button that appears, then choose the `classic-feed-chrome` folder.
+7. Open Facebook. If it was already open, reload the page.
 
-To update, replace the contents of that folder with the new version, then click the reload button on the extension's card.
+To update, download and unzip the new version, and replace the files in your `classic-feed-chrome` folder with the new ones. Then go back to the extensions page from step 4, click the reload button (the circular arrow) on the Classic Feed card, and reload Facebook.
 
 ### Firefox
 
-The Firefox zip is not signed by Mozilla, and the standard version of Firefox only installs unsigned extensions temporarily.
+The Firefox version is not signed by Mozilla yet, so the regular version of Firefox can only install it temporarily. If you're not sure which Firefox you have, it's most likely the regular one.
 
-**Standard Firefox (removed when you close the browser)**
+**Regular Firefox (you'll need to repeat steps 2 to 5 each time you restart Firefox)**
 
-1. Download `classic-feed-firefox-<version>.zip` from the [latest release](https://github.com/andyfriedman/classic-feed/releases/latest). You don't need to unzip it.
-2. Open `about:debugging#/runtime/this-firefox`.
-3. Click **Load Temporary Add-on…** and choose the zip file.
-4. Reload Facebook.
+1. Go to the [latest release](https://github.com/andyfriedman/classic-feed/releases/latest) page. Under **Assets**, click the file whose name starts with `classic-feed-firefox` to download it. You don't need to unzip it.
+2. Open a new tab, type `about:debugging#/runtime/this-firefox` in the address bar at the top, and press **Enter**.
+3. Click the **Load Temporary Add-on…** button.
+4. Choose the zip file you downloaded, usually in your **Downloads** folder.
+5. Open Facebook. If it was already open, reload the page.
 
 **Firefox Developer Edition, Nightly or ESR (stays installed)**
 
-1. Download the same zip file.
-2. Open `about:config` and set `xpinstall.signatures.required` to `false`. This lets Firefox install any unsigned extension, so only install ones you trust.
-3. Open `about:addons`, click the gear icon, then **Install Add-on From File…** and choose the zip file.
-4. Reload Facebook.
+1. Download the zip file as described in step 1 above.
+2. Open a new tab, type `about:config` in the address bar, and press **Enter**. If you see a warning, click the button to accept it and continue.
+3. In the search box on that page, type `xpinstall.signatures.required`. If it says `true`, double-click it to change it to `false`. This lets Firefox install any unsigned extension, so only install ones you trust.
+4. Type `about:addons` in the address bar and press **Enter**. If you see a list of categories on the left, click **Extensions**.
+5. Click the gear icon near the top of the page, choose **Install Add-on From File…**, and select the zip file you downloaded.
+6. Click **Add** when Firefox asks you to confirm.
+7. Open Facebook. If it was already open, reload the page.
 
-If nothing changes on Facebook, open `about:addons`, select Classic Feed, and check on the **Permissions** tab that it can access facebook.com.
+**If nothing changes on Facebook:** type `about:addons` in the address bar and press **Enter**. Click **Extensions**, then **Classic Feed for Facebook**, then the **Permissions** tab, and make sure access to facebook.com is turned on.
 
 ## Good to know
 
