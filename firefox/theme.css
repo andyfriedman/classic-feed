@@ -1,0 +1,62 @@
+/* Classic theme, circa 2010. Active only while <html> has data-cf-theme. */
+html[data-cf-theme],
+html[data-cf-theme] .__fb-light-mode {
+  --surface-background: #fff !important;
+  --card-background: #fff !important;
+  --web-wash: #fff !important;
+  --nav-bar-background: #3b5998 !important;
+  --primary-text: #333 !important;
+  --secondary-text: #777 !important;
+  --blue-link: #3b5998 !important;
+  --accent: #3b5998 !important;
+  --primary-button-background: #5b74a8 !important;
+  --secondary-button-background: #eceff5 !important;
+  --comment-background: #edeff4 !important;
+  --highlight-bg: #d8dfea !important;
+  --divider: #d8dfea !important;
+  --card-corner-radius: 0px !important;
+  --button-corner-radius: 2px !important;
+  --card-box-shadow: none !important;
+}
+html[data-cf-theme] body,
+html[data-cf-theme] body :is(span, a, h1, h2, h3, h4, div, input, label) {
+  font-family: "Lucida Grande", Tahoma, Verdana, Arial, sans-serif !important;
+}
+
+/* Blue bar */
+html[data-cf-theme] [role="banner"],
+html[data-cf-theme] [role="banner"] .__fb-light-mode {
+  --primary-icon: #fff !important; --secondary-icon: #c5cfe3 !important; --accent: #fff !important;
+  --secondary-button-background: rgba(255,255,255,.18) !important;
+}
+html[data-cf-theme] [role="banner"] label { background: #fff !important; border-radius: 0 !important; }
+html[data-cf-theme] [role="banner"] label :is(svg, i, span) { color: #777 !important; fill: #777 !important; }
+
+/* Flat posts divided by a thin line */
+html[data-cf-theme] [aria-posinset] div { box-shadow: none !important; border-radius: 0 !important; }
+html[data-cf-theme] [aria-posinset] { border-bottom: 1px solid #d8dfea; }
+html[data-cf-theme] [role="dialog"] { border-radius: 0 !important; }
+html[data-cf-theme] :is([aria-posinset], [role="article"]) span { font-size: 13px !important; line-height: 1.4 !important; }
+
+/* Blue names */
+html[data-cf-theme] :is([aria-posinset], [role="article"]) :is(h2, h3, h4, strong) :is(a, span) { color: var(--blue-link) !important; }
+html[data-cf-theme] [role="article"] a[role="link"] span { color: var(--blue-link) !important; }
+
+/* Square profile pictures */
+html[data-cf-theme] svg[role="img"] mask > circle:first-child { r: 500px; }
+html[data-cf-theme] svg[role="img"] g[mask] > circle { display: none; }
+
+/* Like / Comment / Share as words */
+html[data-cf-theme] [data-ad-rendering-role="like_button"]::after { content: "Like"; }
+html[data-cf-theme] [data-ad-rendering-role="comment_button"]::after { content: "Comment"; }
+html[data-cf-theme] [data-ad-rendering-role="share_button"]::after { content: "Share"; }
+html[data-cf-theme] [data-ad-rendering-role$="e_button"]::after,
+html[data-cf-theme] [data-ad-rendering-role="comment_button"]::after {
+  color: var(--blue-link); font-size: 12px; margin-left: 4px; align-self: center;
+}
+html[data-cf-theme] :is([data-ad-rendering-role="like_button"], [data-ad-rendering-role="comment_button"], [data-ad-rendering-role="share_button"]) {
+  display: flex; align-items: center;
+}
+html[data-cf-theme] :has(> :is([data-ad-rendering-role="like_button"], [data-ad-rendering-role="comment_button"], [data-ad-rendering-role="share_button"])) {
+  flex-direction: row !important; align-items: center !important; width: auto !important;
+}

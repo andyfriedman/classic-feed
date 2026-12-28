@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><title>Classic Feed</title>
+<style>
+  body { width: 270px; margin: 0; font: 13px/1.4 "Lucida Grande", Tahoma, Verdana, Arial, sans-serif; color: #333; background: #fff; }
+  h1 { margin: 0; padding: 9px 12px; font-size: 14px; color: #fff; background: #3b5998; }
+  label { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; border-bottom: 1px solid #d8dfea; cursor: pointer; }
+  label:first-of-type { background: #edeff4; font-weight: bold; }
+  small { display: block; color: #666; font-size: 11px; }
+  /* The knob is a background, because not every browser draws ::after on inputs. */
+  input {
+    appearance: none; flex: none; width: 34px; height: 18px; margin: 0; border-radius: 9px; cursor: pointer;
+    background: #8a8f99 radial-gradient(circle at center, #fff 6.5px, transparent 7px) no-repeat left / 18px 18px;
+  }
+  input:checked { background-color: #3b5998; background-position: right; }
+  input:focus-visible { outline: 2px solid #3b5998; outline-offset: 2px; }
+</style>
+<h1>Classic Feed</h1>
+<label>Classic theme <input type="checkbox" role="switch" id="classicTheme"></label>
+<label>Newest posts first <input type="checkbox" role="switch" id="chronological"></label>
+<label>Hide ads <input type="checkbox" role="switch" id="hideAds"></label>
+<label>Hide suggestions <input type="checkbox" role="switch" id="hideSuggestions"></label>
+<label><span>Hide reels <small>Includes reels your friends share</small></span> <input type="checkbox" role="switch" id="hideReels"></label>
+<label><span>Fold group pile-ups <small>5 or more posts in a row from one group</small></span> <input type="checkbox" role="switch" id="foldGroups"></label>
+<label><span>Stop auto-refresh <small>Keeps your place when you come back</small></span> <input type="checkbox" role="switch" id="stopRefresh"></label>
+<label>Show all comments <input type="checkbox" role="switch" id="allComments"></label>
+<script src="settings.js"></script><script src="popup.js"></script>
+</html>
