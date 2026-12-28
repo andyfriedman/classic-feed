@@ -46,27 +46,22 @@ To update, download and unzip the new version, and replace the files in your `cl
 
 ### Firefox
 
-The Firefox version is not signed by Mozilla yet, so the regular version of Firefox can only install it temporarily. If you're not sure which Firefox you have, it's most likely the regular one.
+The Firefox version is signed by Mozilla, so it works in the regular version of Firefox and stays installed after you restart.
 
-**Regular Firefox (you'll need to repeat steps 2 to 5 each time you restart Firefox)**
+1. **Using Firefox**, go to the [latest release](https://github.com/andyfriedman/classic-feed/releases/latest) page. Under **Assets**, click the file whose name starts with `classic-feed-firefox` and ends in `.xpi`.
+2. Firefox may offer to install it right away. If it says it prevented the site from installing software, click **Continue to Installation**.
+3. Click **Add** when Firefox asks you to confirm.
+4. Open Facebook. If it was already open, reload the page.
 
-1. Go to the [latest release](https://github.com/andyfriedman/classic-feed/releases/latest) page. Under **Assets**, click the file whose name starts with `classic-feed-firefox` to download it. You don't need to unzip it.
-2. Open a new tab, type `about:debugging#/runtime/this-firefox` in the address bar at the top, and press **Enter**.
-3. Click the **Load Temporary Add-on…** button.
-4. Choose the zip file you downloaded, usually in your **Downloads** folder.
-5. Open Facebook. If it was already open, reload the page.
+**If the file downloads instead of installing:**
 
-**Firefox Developer Edition, Nightly or ESR (stays installed)**
-
-1. Download the zip file as described in step 1 above.
-2. Open a new tab, type `about:config` in the address bar, and press **Enter**. If you see a warning, click the button to accept it and continue.
-3. In the search box on that page, type `xpinstall.signatures.required`. If it says `true`, double-click it to change it to `false`. This lets Firefox install any unsigned extension, so only install ones you trust.
-4. Type `about:addons` in the address bar and press **Enter**. If you see a list of categories on the left, click **Extensions**.
-5. Click the gear icon near the top of the page, choose **Install Add-on From File…**, and select the zip file you downloaded.
-6. Click **Add** when Firefox asks you to confirm.
-7. Open Facebook. If it was already open, reload the page.
+1. Open a new tab, type `about:addons` in the address bar at the top, and press **Enter**. If you see a list of categories on the left, click **Extensions**.
+2. Click the gear icon near the top of the page and choose **Install Add-on From File…**.
+3. Choose the `.xpi` file you downloaded, usually in your **Downloads** folder, then continue from step 3 above.
 
 **If nothing changes on Facebook:** type `about:addons` in the address bar and press **Enter**. Click **Extensions**, then **Classic Feed for Facebook**, then the **Permissions** tab, and make sure access to facebook.com is turned on.
+
+To update, install the `.xpi` file from the newest release the same way. It replaces the old version.
 
 ## Good to know
 
