@@ -1,6 +1,6 @@
 # Classic Feed for Facebook
 
-Remember when Facebook was just your friends, newest posts first? Before all the ads, algorithms, automatic refreshes, and suggestions? **Classic Feed** is a browser extension for Chrome and Firefox that brings back the simpler feed of early Facebook, when it was fun to use without all the unwanted distractions.
+Remember when Facebook was just your friends and the newest posts appeared first? Before all the ads, algorithms, automatic refreshes, and suggestions. **Classic Feed** is a browser extension for Chrome and Firefox that brings back the simpler feed of early Facebook, when it was fun to use without all the unwanted distractions.
 
 ![Illustration of a Facebook news feed in the style of 2010](docs/classic-feed-2010.png)
 
