@@ -1,6 +1,6 @@
 # Classic Feed for Facebook
 
-Remember when Facebook was just your friends and the newest posts appeared first? Before all the ads, algorithms, automatic refreshes, reels and suggestions. **Classic Feed** is a browser extension for Chrome and Firefox that brings back the simpler feed of early Facebook, when it was fun to use without all the unwanted distractions.
+Remember when Facebook was just your friends and the newest posts appeared first? Before all the ads, algorithms, automatic refreshes, reels and suggestions. **Classic Feed** is a desktop browser extension for Chrome and Firefox that brings back the simpler feed of early Facebook, when it was fun to use without all the unwanted distractions.
 
 ![Illustration of a Facebook news feed in the style of 2010](docs/classic-feed-2010.png)
 
@@ -21,13 +21,13 @@ Click the extension's icon to turn any of these on or off.
 
 ## Install
 
-| Browser | Supported |
+| Desktop browser | Supported |
 |---|---|
 | Chrome, and Chromium browsers such as Edge and Brave | Yes, version 111 or later |
-| Firefox (desktop) | Yes, version 140 or later |
+| Firefox | Yes, version 140 or later |
 | Safari | No |
 
-> **Note:** There is currently no extension for Safari.
+> **Note:** Classic Feed only works in desktop browsers, on a Windows, Mac or Linux computer. It doesn't work on phones or tablets, or in the Facebook app. There is also currently no extension for Safari.
 
 ### Chrome, Edge and Brave
 
@@ -65,7 +65,7 @@ To update, install the `.xpi` file from the newest release the same way. It repl
 
 ## Good to know
 
-- It works on facebook.com on a computer, with Facebook set to English.
+- It works on facebook.com in a desktop browser, with Facebook set to English.
 - Everything runs in your browser. The extension doesn't collect your data or send it anywhere. Your on/off settings are saved in the browser's own extension storage, which may sync between your devices if you use browser sync.
 - When Facebook redesigns its pages, parts of this may need updating.
 
